@@ -176,9 +176,9 @@
   <section class="above" aria-labelledby="aboveTitle">
     <header class="section-head section-head--center">
       <h2 class="section-title" id="aboveTitle">Seen from above</h2>
-      <p class="section-note">Some cakes are designed to be looked down on. Scroll, and they turn as they would on the decorating table.</p>
+      <p class="section-note">Some cakes are designed to be looked down on. Move through them and they turn, as they would on the decorating table.</p>
     </header>
-    <ul class="discs" role="list">
+    <ul class="discs" id="discs" role="list">
       <li class="disc disc--1">
         <button type="button" data-photo="pistachio" aria-label="Open Pistachio and Pomegranate">
           <img class="disc__img" data-spin="1" src="pistachio-disc-480.webp" srcset="pistachio-disc-480.webp 480w, pistachio-disc-900.webp 900w"
@@ -208,6 +208,11 @@
         <p class="disc__name">Daisies on Yellow</p>
       </li>
     </ul>
+    <div class="discs__nav">
+      <button type="button" id="discPrev">Previous</button>
+      <span id="discCount" aria-live="polite">1 / 4</span>
+      <button type="button" id="discNext">Next</button>
+    </div>
   </section>
 
   <!-- ───────────── Gallery ───────────── -->
@@ -294,6 +299,13 @@
     <p class="footer__small">Every cake shown here was designed and made by Aysouda.<br>This website was made for her with love, Christmas 2026.</p>
   </div>
 </footer>
+
+<!-- Phone only: quick links within thumb reach -->
+<nav class="dock" id="dock" aria-label="Quick links">
+  <a href="#collection">Collection</a>
+  <a href="#gallery">Gallery</a>
+  <a class="dock__cta" href="#contact">Enquire</a>
+</nav>
 
 <!-- Full-screen photo viewer -->
 <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">

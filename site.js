@@ -73,7 +73,7 @@
   $('menuClose').addEventListener('click', function () { menu.close(); });
 
   // highlight the section being read
-  var navLinks = [].slice.call(document.querySelectorAll('.nav__links a'));
+  var navLinks = [].slice.call(document.querySelectorAll('.nav__links a, .dock a'));
   if ('IntersectionObserver' in window) {
     var spy = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
@@ -112,6 +112,7 @@
       if (r.bottom < -100 || r.top > vh + 100) return;
       var progress = (r.top + r.height / 2) / vh - 0.5;          // -0.5 … 0.5
       var deg = progress * 70 * Number(img.dataset.spin);
+      if (swipeRow()) deg = progress * 24 + ((r.left + r.width / 2) / window.innerWidth - 0.5) * 120;
       img.style.transform = 'rotate(' + deg.toFixed(2) + 'deg)';
     });
   }
@@ -119,6 +120,52 @@
     if (!ticking) { ticking = true; requestAnimationFrame(onFrame); }
   }, { passive: true });
   window.addEventListener('resize', onFrame);
+
+  /* ── Phone: swipe row of cakes, and the dock ────────────── */
+
+  var discs = $('discs'), dock = $('dock'), contactEl = $('contact');
+  function swipeRow() { return discs && discs.scrollWidth > discs.clientWidth + 4; }
+  function discIndex() {
+    var items = discs.children, mid = discs.scrollLeft + discs.clientWidth / 2, best = 0, gap = Infinity;
+    for (var i = 0; i < items.length; i++) {
+      var d = Math.abs(items[i].offsetLeft + items[i].offsetWidth / 2 - mid);
+      if (d < gap) { gap = d; best = i; }
+    }
+    return best;
+  }
+  function discGo(i) {
+    var items = discs.children;
+    i = Math.max(0, Math.min(items.length - 1, i));
+    discs.scrollTo({ left: items[i].offsetLeft + items[i].offsetWidth / 2 - discs.clientWidth / 2, behavior: reduceMotion ? 'auto' : 'smooth' });
+  }
+  function discState() {
+    var i = discIndex(), n = discs.children.length;
+    $('discCount').textContent = (i + 1) + ' / ' + n;
+    $('discPrev').disabled = i === 0;
+    $('discNext').disabled = i === n - 1;
+  }
+  if (discs) {
+    discs.addEventListener('scroll', function () {
+      discState();
+      if (!ticking) { ticking = true; requestAnimationFrame(onFrame); }
+    }, { passive: true });
+    $('discPrev').addEventListener('click', function () { discGo(discIndex() - 1); });
+    $('discNext').addEventListener('click', function () { discGo(discIndex() + 1); });
+    discs.addEventListener('keydown', function (e) {
+      if (!swipeRow()) return;
+      if (e.key === 'ArrowRight') { e.preventDefault(); discGo(discIndex() + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); discGo(discIndex() - 1); }
+    });
+    discState();
+  }
+  function dockState() {
+    if (!dock) return;
+    var past = window.scrollY > window.innerHeight * 0.55;
+    var atContact = contactEl && contactEl.getBoundingClientRect().top < window.innerHeight * 0.8;
+    dock.classList.toggle('is-on', past && !atContact);
+  }
+  window.addEventListener('scroll', dockState, { passive: true });
+  dockState();
   onFrame();
 
   /* ── Images unveil as they arrive ───────────────────────── */
@@ -278,13 +325,22 @@
   var stage = $('lbStage'), startX = null, startY = 0;
   stage.addEventListener('click', function (e) { if (e.target === stage) lightbox.close(); });
   stage.addEventListener('pointerdown', function (e) { startX = e.clientX; startY = e.clientY; });
+  stage.addEventListener('pointermove', function (e) {
+    if (startX == null || e.pointerType === 'mouse' || reduceMotion) return;
+    var dx = e.clientX - startX;
+    if (Math.abs(dx) < 8) return;
+    lbImg.classList.add('is-dragging');
+    lbImg.style.transform = 'translateX(' + dx + 'px) rotate(' + (dx / 40).toFixed(2) + 'deg)';
+    lbImg.style.opacity = String(Math.max(0.35, 1 - Math.abs(dx) / 500));
+  });
+  function dropDrag() { lbImg.classList.remove('is-dragging'); lbImg.style.transform = ''; lbImg.style.opacity = ''; }
   stage.addEventListener('pointerup', function (e) {
     if (startX == null) return;
     var dx = e.clientX - startX, dy = e.clientY - startY;
-    startX = null;
+    startX = null; dropDrag();
     if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) showPhoto(lbIndex + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
   });
-  stage.addEventListener('pointercancel', function () { startX = null; });
+  stage.addEventListener('pointercancel', function () { startX = null; dropDrag(); });
   lbImg.draggable = false;
 
   // the turntable cakes open in the viewer too
