@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aysouda | Handmade celebration cakes</title>
+<meta name="claude:search" content="Portfolio website for Aysouda, a cake artist who makes handmade celebration cakes. Visitors browse a featured collection, open detail views of individual cakes, filter a photo gallery with a full-screen lightbox, read about her and find how to enquire. Dark indigo editorial design with buttercream and saffron accents and serif italic headings; a luxury patisserie or cake atelier site.">
+<meta name="description" content="Aysouda makes celebration cakes by hand: painted buttercream, fresh fruit and flowers, piped borders. Browse the collection and get in touch about a cake of your own.">
+<meta name="theme-color" content="#131A3C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aysouda | Handmade celebration cakes">
+<meta property="og:description" content="Painted buttercream, fresh fruit and flowers, borders piped by hand. Every cake begins with someone in mind.">
+<meta property="og:image" content="og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Jost:wght@300..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip" href="#collection">Skip to the collection</a>
+
+<header class="nav" id="nav">
+  <a class="wordmark" href="#top" aria-label="Aysouda, back to the top">Aysouda</a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#collection">The Collection</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About Aysouda</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="nav__menu" type="button" id="menuOpen" aria-haspopup="dialog" aria-controls="menu">Menu</button>
+</header>
+
+<dialog class="menu" id="menu" aria-label="Menu">
+  <div class="menu__top">
+    <span class="wordmark">Aysouda</span>
+    <button class="nav__menu" type="button" id="menuClose">Close</button>
+  </div>
+  <nav class="menu__links" aria-label="Main">
+    <a href="#top">Home</a>
+    <a href="#collection">The Collection</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About Aysouda</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</dialog>
+
+<main id="top">
+
+  <!-- ───────────── Hero ───────────── -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero__text">
+      <h1 class="hero__title" id="heroTitle">
+        <span class="line"><span>Every cake</span></span>
+        <span class="line"><span>begins with</span></span>
+        <span class="line"><span>someone in mind.</span></span>
+      </h1>
+      <p class="hero__lede">Celebration cakes, designed and made by hand by Aysouda.</p>
+      <a class="btn" href="#collection">See the collection</a>
+    </div>
+    <figure class="hero__figure">
+      <div class="hero__frame">
+        <img id="heroImg" src="images/merry-bright-960.webp"
+             srcset="images/merry-bright-480.webp 480w, images/merry-bright-960.webp 960w, images/merry-bright-1600.webp 1600w"
+             sizes="(min-width: 900px) 44vw, 100vw" width="3024" height="4032" fetchpriority="high"
+             alt="A white Christmas cake with red and green drips, Merry Christmas in red lettering, and Santa, a snowman, a tree and a reindeer on top, held up outdoors.">
+      </div>
+      <figcaption class="hero__caption">
+        <span class="hero__caption-title">Merry &amp; Bright</span>
+        <button class="textlink" type="button" data-piece="merry-bright">View this cake</button>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- ───────────── Introduction ───────────── -->
+  <section class="intro" aria-label="Introduction">
+    <p class="intro__statement">Fresh berries and figs. Real flowers. Borders piped by hand, and buttercream brushed on like paint. Aysouda makes celebration cakes one at a time, each for a particular person and a particular day.</p>
+    <figure class="intro__a unveil">
+      <img src="images/berries-chocolate-960.webp" srcset="images/berries-chocolate-480.webp 480w, images/berries-chocolate-960.webp 960w, images/berries-chocolate-1200.webp 1200w"
+           sizes="(min-width: 900px) 30vw, 62vw" width="1200" height="1600" loading="lazy"
+           alt="A cake with a chocolate drip, piled with strawberries, raspberries, blackberries, blueberries and mint.">
+    </figure>
+    <figure class="intro__b unveil">
+      <img src="images/god-bless-960.webp" srcset="images/god-bless-480.webp 480w, images/god-bless-960.webp 960w, images/god-bless-1600.webp 1600w"
+           sizes="(min-width: 900px) 20vw, 46vw" width="3024" height="4032" loading="lazy"
+           alt="A white textured cake topped with white roses and a gold dove, with gold lettering reading God Bless.">
+    </figure>
+  </section>
+
+  <!-- ───────────── The Collection ───────────── -->
+  <section class="collection" id="collection" aria-labelledby="collectionTitle">
+    <header class="section-head">
+      <h2 class="section-title" id="collectionTitle">The Collection</h2>
+      <p class="section-note">A few cakes to begin with. Open any of them for a closer look.</p>
+    </header>
+
+    <article class="piece piece--hearts">
+      <figure class="piece__img unveil">
+        <img src="images/two-hearts-880.webp" srcset="images/two-hearts-480.webp 480w, images/two-hearts-880.webp 880w"
+             sizes="(min-width: 900px) 42vw, 100vw" width="880" height="1168" loading="lazy"
+             alt="A heart-shaped cake split down the middle, one half dark chocolate brown reading Bye 20s, the other cream reading Hello 30s, both edged with piped shells.">
+      </figure>
+      <div class="piece__text">
+        <h3 class="piece__title">Bye 20s, Hello 30s</h3>
+        <p>One heart, two decades. The dark half bows out, the pale half steps in, and a piped shell border runs all the way round to hold them together.</p>
+        <button class="textlink" type="button" data-piece="two-hearts">View this cake</button>
+      </div>
+    </article>
+
+    <article class="piece piece--teal">
+      <div class="piece__text">
+        <h3 class="piece__title">Teal &amp; Gold</h3>
+        <p>A smooth teal finish flecked with gold leaf, ringed with blueberries, fresh mint and gilded spheres. Quiet from across the room, rich up close.</p>
+        <button class="textlink" type="button" data-piece="teal-gold">View this cake</button>
+      </div>
+      <figure class="piece__img unveil">
+        <img src="images/teal-gold-960.webp" srcset="images/teal-gold-480.webp 480w, images/teal-gold-960.webp 960w, images/teal-gold-1600.webp 1600w"
+             sizes="(min-width: 900px) 50vw, 100vw" width="1600" height="1600" loading="lazy"
+             alt="A teal cake scattered with gold leaf, decorated with blueberries, mint leaves and gold spheres, on a gold board against marble.">
+      </figure>
+    </article>
+
+    <article class="piece piece--blue">
+      <figure class="piece__img piece__img--one unveil">
+        <img src="images/brambles-on-blue-2-960.webp" srcset="images/brambles-on-blue-2-480.webp 480w, images/brambles-on-blue-2-960.webp 960w, images/brambles-on-blue-2-1600.webp 1600w"
+             sizes="(min-width: 900px) 30vw, 58vw" width="2268" height="4032" loading="lazy"
+             alt="A royal blue cake crowned with a wreath of blackberries, blueberries and mint, with a gold Happy Birthday plaque, on a patterned cloth.">
+      </figure>
+      <div class="piece__text">
+        <h3 class="piece__title">Brambles on Blue</h3>
+        <p>Royal blue under a wreath of blackberries, blueberries and mint, signed in gold. It was photographed on a patterned cloth that could hold its own against it.</p>
+        <button class="textlink" type="button" data-piece="brambles-on-blue">View this cake</button>
+      </div>
+      <figure class="piece__img piece__img--two unveil">
+        <img src="images/brambles-on-blue-960.webp" srcset="images/brambles-on-blue-480.webp 480w, images/brambles-on-blue-960.webp 960w, images/brambles-on-blue-1600.webp 1600w"
+             sizes="(min-width: 900px) 22vw, 42vw" width="2268" height="4032" loading="lazy"
+             alt="The same royal blue birthday cake seen from the front, its gold Happy Birthday plaque catching the light.">
+      </figure>
+    </article>
+
+    <div class="piece-pair">
+      <article class="piece piece--autumn">
+        <figure class="piece__img unveil">
+          <img src="images/autumn-palette-960.webp" srcset="images/autumn-palette-480.webp 480w, images/autumn-palette-960.webp 960w, images/autumn-palette-1200.webp 1200w"
+               sizes="(min-width: 900px) 34vw, 100vw" width="1200" height="1600" loading="lazy"
+               alt="A white cake marked with palette-knife strokes of orange and yellow, topped with dried orange slices and acorns, with a cinnamon bundle and pine cone beside it.">
+        </figure>
+        <div class="piece__text">
+          <h3 class="piece__title">Autumn Palette</h3>
+          <p>Palette-knife strokes of amber, saffron and rust across white, under dried orange wheels, acorns and a tied bundle of cinnamon.</p>
+          <button class="textlink" type="button" data-piece="autumn-palette">View this cake</button>
+        </div>
+      </article>
+      <article class="piece piece--figs">
+        <figure class="piece__img unveil">
+          <img src="images/figs-in-white-960.webp" srcset="images/figs-in-white-480.webp 480w, images/figs-in-white-960.webp 960w, images/figs-in-white-1200.webp 1200w"
+               sizes="(min-width: 900px) 28vw, 100vw" width="1200" height="1600" loading="lazy"
+               alt="A tall white cake with a ruffled piped rim, decorated with cut figs, dark berries and rosemary.">
+        </figure>
+        <div class="piece__text">
+          <h3 class="piece__title">Figs in White</h3>
+          <p>A tall white cake with a ruffled piped crown, set with cut figs, dark berries and a single sprig of rosemary.</p>
+          <button class="textlink" type="button" data-piece="figs-in-white">View this cake</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ───────────── From above (turntable) ───────────── -->
+  <section class="above" aria-labelledby="aboveTitle">
+    <header class="section-head section-head--center">
+      <h2 class="section-title" id="aboveTitle">Seen from above</h2>
+      <p class="section-note">Some cakes are designed to be looked down on. Scroll, and they turn as they would on the decorating table.</p>
+    </header>
+    <ul class="discs" role="list">
+      <li class="disc disc--1">
+        <button type="button" data-photo="pistachio" aria-label="Open Pistachio and Pomegranate">
+          <img class="disc__img" data-spin="1" src="images/pistachio-disc-480.webp" srcset="images/pistachio-disc-480.webp 480w, images/pistachio-disc-900.webp 900w"
+               sizes="(min-width: 900px) 24vw, 44vw" width="900" height="900" loading="lazy" alt="A pale green tart seen from above, ringed with chopped pistachio and pomegranate seeds.">
+        </button>
+        <p class="disc__name">Pistachio &amp; Pomegranate</p>
+      </li>
+      <li class="disc disc--2">
+        <button type="button" data-photo="winter-wreath" aria-label="Open Winter Wreath">
+          <img class="disc__img" data-spin="-1" src="images/winter-wreath-disc-480.webp" srcset="images/winter-wreath-disc-480.webp 480w, images/winter-wreath-disc-900.webp 900w"
+               sizes="(min-width: 900px) 30vw, 44vw" width="900" height="900" loading="lazy" alt="A red Christmas cake seen from above with a piped green wreath, red bows and the words Merry Christmas.">
+        </button>
+        <p class="disc__name">Winter Wreath</p>
+      </li>
+      <li class="disc disc--3">
+        <button type="button" data-photo="orange-swirl" aria-label="Open Orange Swirl">
+          <img class="disc__img" data-spin="1" src="images/orange-swirl-disc-480.webp" srcset="images/orange-swirl-disc-480.webp 480w, images/orange-swirl-disc-900.webp 900w"
+               sizes="(min-width: 900px) 22vw, 44vw" width="900" height="900" loading="lazy" alt="A swirled ring cake dusted with sugar, an orange twist at its centre and cinnamon sticks beside it.">
+        </button>
+        <p class="disc__name">Orange Swirl</p>
+      </li>
+      <li class="disc disc--4">
+        <button type="button" data-photo="daisies" aria-label="Open Daisies on Yellow">
+          <img class="disc__img" data-spin="-1" src="images/daisies-disc-480.webp" srcset="images/daisies-disc-480.webp 480w, images/daisies-disc-900.webp 900w"
+               sizes="(min-width: 900px) 26vw, 44vw" width="900" height="900" loading="lazy" alt="A yellow cake with a piped shell border, seen from above, half covered in daisies and asters.">
+        </button>
+        <p class="disc__name">Daisies on Yellow</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ───────────── Gallery ───────────── -->
+  <section class="gallery" id="gallery" aria-labelledby="galleryTitle">
+    <header class="section-head">
+      <h2 class="section-title" id="galleryTitle">Gallery</h2>
+      <p class="section-note" id="galleryCount">Every cake photographed so far.</p>
+    </header>
+    <div class="filters" id="filters" role="group" aria-label="Filter the gallery"></div>
+    <div class="grid" id="grid"></div>
+    <noscript><p class="section-note">The gallery needs JavaScript switched on to display.</p></noscript>
+  </section>
+
+  <!-- ───────────── About ───────────── -->
+  <section class="about" id="about" aria-labelledby="aboutTitle">
+    <div class="about__inner">
+      <figure class="about__main unveil">
+        <img src="images/roses-for-tea-960.webp" srcset="images/roses-for-tea-480.webp 480w, images/roses-for-tea-960.webp 960w, images/roses-for-tea-1600.webp 1600w"
+             sizes="(min-width: 900px) 58vw, 100vw" width="2048" height="1152" loading="lazy"
+             alt="A pink cake with piped roses on a silver stand, on a paisley tablecloth beside a tray of tea cups, floral china and a glass teapot.">
+      </figure>
+      <h2 class="section-title about__title" id="aboutTitle">About <br>Aysouda</h2>
+      <div class="about__text">
+        <p class="about__lead">A cake is often the one thing on the table made for a single person.</p>
+        <p>Aysouda makes hers by hand and treats each one as a small portrait: the colours someone loves, the age they are turning, the season they are celebrating in.</p>
+        <p>The cakes on these pages have already been to their parties. They have stood on Christmas tables, held candles for a thirty-ninth and a forty-first, seen off someone's twenties, and shared a cloth with tea cups and the good china.</p>
+        <p>If you have a celebration coming, she would love to hear about it.</p>
+        <a class="textlink" href="#contact">Get in touch</a>
+      </div>
+      <figure class="about__side unveil">
+        <img src="images/long-table-960.webp" srcset="images/long-table-480.webp 480w, images/long-table-960.webp 960w, images/long-table-1600.webp 1600w"
+             sizes="(min-width: 900px) 34vw, 78vw" width="5120" height="2880" loading="lazy"
+             alt="A long rectangular cream cake with a piped border, orange slices, dark berries and rosemary, on a deep red cloth.">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ───────────── Contact ───────────── -->
+  <section class="contact" id="contact" aria-labelledby="contactTitle">
+    <div class="contact__intro">
+      <h2 class="contact__title" id="contactTitle">Planning a celebration? Tell Aysouda about it.</h2>
+      <p class="contact__note">Share the occasion, the date and anything the person loves. Every cake starts from there.</p>
+      <div class="contact__actions" id="contactActions"></div>
+    </div>
+    <form class="form" id="enquiry" novalidate>
+      <div class="field">
+        <label for="fName">Your name</label>
+        <input id="fName" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="fReach">Email or phone number</label>
+        <input id="fReach" name="contact" type="text" autocomplete="email" required>
+      </div>
+      <div class="field field--half">
+        <label for="fOccasion">Occasion</label>
+        <input id="fOccasion" name="occasion" type="text" placeholder="Birthday, Christmas, a thank you">
+      </div>
+      <div class="field field--half">
+        <label for="fDate">Date needed</label>
+        <input id="fDate" name="date" type="date">
+      </div>
+      <div class="field">
+        <label for="fMessage">About the cake</label>
+        <textarea id="fMessage" name="message" rows="4" required placeholder="Who it is for, colours they love, how many people"></textarea>
+      </div>
+      <div class="form__foot">
+        <button class="btn" type="submit" id="fSend">Send enquiry</button>
+        <p class="form__status" id="fStatus" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="footer__mark" aria-hidden="true">Aysouda</p>
+  <div class="footer__row">
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="#top">Home</a>
+      <a href="#collection">The Collection</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About Aysouda</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="footer__small">Every cake shown here was designed and made by Aysouda.<br>This website was made for her with love, Christmas 2026.</p>
+  </div>
+</footer>
+
+<!-- Full-screen photo viewer -->
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+  <div class="lightbox__bar">
+    <p class="lightbox__count" id="lbCount" aria-live="polite"></p>
+    <button class="nav__menu" type="button" id="lbClose">Close</button>
+  </div>
+  <div class="lightbox__stage" id="lbStage">
+    <img id="lbImg" alt="">
+  </div>
+  <div class="lightbox__foot">
+    <button class="lightbox__arrow" type="button" id="lbPrev">Previous</button>
+    <p class="lightbox__caption"><span id="lbTitle"></span><span id="lbTags"></span></p>
+    <button class="lightbox__arrow" type="button" id="lbNext">Next</button>
+  </div>
+</dialog>
+
+<!-- Cake detail view -->
+<dialog class="detail" id="detail" aria-labelledby="detailTitle">
+  <div class="detail__bar">
+    <span class="wordmark">Aysouda</span>
+    <button class="nav__menu" type="button" id="detailClose">Close</button>
+  </div>
+  <div class="detail__body" id="detailBody"></div>
+</dialog>
+
+<script src="js/content.js"></script>
+<script src="js/site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
