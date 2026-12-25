@@ -20,14 +20,14 @@
   data.photos.forEach(function (p) { photoById[photoKey(p)] = p; });
 
   function photoSrc(p, want) {
-    if (!p.sizes) return 'images/' + p.file;
+    if (!p.sizes) return '' + p.file;
     var w = p.sizes[p.sizes.length - 1];
     for (var i = 0; i < p.sizes.length; i++) { if (p.sizes[i] >= want) { w = p.sizes[i]; break; } }
-    return 'images/' + p.id + '-' + w + '.webp';
+    return '' + p.id + '-' + w + '.webp';
   }
   function photoSrcset(p) {
     if (!p.sizes) return '';
-    return p.sizes.map(function (w) { return 'images/' + p.id + '-' + w + '.webp ' + w + 'w'; }).join(', ');
+    return p.sizes.map(function (w) { return '' + p.id + '-' + w + '.webp ' + w + 'w'; }).join(', ');
   }
   function makeImg(p, sizes, lazy) {
     var img = new Image();
